@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "plums",
+  "version": "${version}",
+  "name": "Plums",
+  "description": "Adds the Plum. A skeleton for registering a new item.",
+  "authors": ["Ploomsy"],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["net.ploomsy.plums.PlumsMod"]
+  },
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=${java_version}",
+    "fabric-api": "*"
+  }
+}

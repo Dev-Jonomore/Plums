@@ -1,0 +1,32 @@
+# Every version in the build, in one place. A module writes `libs.something` and cannot pin
+# its own. To move to a new Minecraft version: bump `minecraft`, then each loader's lines
+# below to the build that targets it.
+
+[versions]
+minecraft = "26.3"
+# Minecraft 26.x runs on Java 25, so everything compiles against it.
+java = "25"
+
+# Fabric -- https://fabricmc.net/develop
+fabric-loom = "1.18.2"
+fabric-loader = "0.19.5"
+fabric-api = "0.161.0+26.3"
+
+# NeoForge -- https://projects.neoforged.net/neoforged/neoforge
+neoforge = "26.3.0.51-beta"
+moddev = "2.0.148"
+
+# Paper -- https://papermc.io/downloads/paper
+paper = "26.3.build.157-beta"
+run-paper = "3.1.0"
+
+[libraries]
+minecraft = { module = "com.mojang:minecraft", version.ref = "minecraft" }
+fabric-loader = { module = "net.fabricmc:fabric-loader", version.ref = "fabric-loader" }
+fabric-api = { module = "net.fabricmc.fabric-api:fabric-api", version.ref = "fabric-api" }
+paper-api = { module = "io.papermc.paper:paper-api", version.ref = "paper" }
+
+[plugins]
+fabric-loom = { id = "net.fabricmc.fabric-loom", version.ref = "fabric-loom" }
+neoforge-moddev = { id = "net.neoforged.moddev", version.ref = "moddev" }
+run-paper = { id = "xyz.jpenilla.run-paper", version.ref = "run-paper" }

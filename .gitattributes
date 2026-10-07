@@ -1,0 +1,8 @@
+# Normalise line endings; keep the wrapper scripts runnable on every OS.
+* text=auto
+/gradlew        text eol=lf
+*.bat           text eol=crlf
+
+# Never touch binary assets.
+*.png binary
+*.jar binary

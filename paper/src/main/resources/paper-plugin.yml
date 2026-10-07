@@ -1,0 +1,14 @@
+name: Plums
+version: '${version}'
+main: net.ploomsy.plums.PlumsPlugin
+api-version: '${minecraft_version}'
+description: Adds a fake Plum item. A skeleton for custom items on Paper.
+authors:
+  - Ploomsy
+
+# Commands are not declared here: paper-plugin.yml has no commands section, they are
+# registered in code (see PlumsPlugin).
+permissions:
+  plums.give:
+    description: Lets you run /plum to give yourself a Plum
+    default: op

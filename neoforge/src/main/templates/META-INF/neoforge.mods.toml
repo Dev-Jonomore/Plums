@@ -1,0 +1,26 @@
+# Template: the dollar-brace placeholders below are filled in by the generateModMetadata task
+# (see build.gradle.kts), so avoid writing that syntax anywhere else in this file, comments included.
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "plums"
+version = "${mod_version}"
+displayName = "Plums"
+authors = "Ploomsy"
+description = '''
+Adds the Plum. A skeleton for registering a new item.
+'''
+
+[[dependencies.plums]]
+modId = "neoforge"
+type = "required"
+versionRange = "[${neo_version},)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.plums]]
+modId = "minecraft"
+type = "required"
+versionRange = "${minecraft_version_range}"
+ordering = "NONE"
+side = "BOTH"
